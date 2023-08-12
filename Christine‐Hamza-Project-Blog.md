@@ -1,0 +1,1 @@
+Welcome to the Smart-HomeGuard wiki! This page will document all the stuff we'll be doing throughout the project phase. The initial intention was to build a security robot for Smart Home Security. To begin with, we will focus on the user's app, the computer vision technology, and machine learning models for security purposes
